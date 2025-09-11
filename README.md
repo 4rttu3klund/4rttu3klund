@@ -14,3 +14,12 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+I'm an ICT student at the LAB University of Applied Sciences. I'm currently learning about the basics of ICT and its many applications. 
+## Experience 
+I don't have any work experience in ICT, nor did I have any skills related to this field when starting my studies. I'd say I'm mostly interested in the programming side of things, even though my coding skills still need quite a lot of work. Creating a fully functional video game from start to finish would be a dream project for me, even though I'm certain I don't yet grasp how much effort such a project would take. 
+## My general interests 
+Besides technology in general and video games, I'm also interested in 
+<details>
+<summary>Expand</summary>
+(metal) music, nature walks and/or cycling, cooking, history and global politics
+</details> 
